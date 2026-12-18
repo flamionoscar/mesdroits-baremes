@@ -1,0 +1,65 @@
+{
+  "schema": 1,
+  "params": {
+    "pass_annuel": {
+      "label": "Plafond annuel de la Sécurité sociale",
+      "default": 46368,
+      "min": 40000,
+      "max": 70000
+    },
+    "taux_cotis_ae": {
+      "label": "Taux de cotisations micro-entrepreneur",
+      "default": 0.123,
+      "min": 0.05,
+      "max": 0.35
+    },
+    "acre_reduction": {
+      "label": "Réduction ACRE",
+      "default": 0.5,
+      "min": 0.1,
+      "max": 0.9
+    },
+    "vfl_taux": {
+      "label": "Versement libératoire (BIC services)",
+      "default": 0.017,
+      "min": 0.005,
+      "max": 0.05
+    },
+    "vfl_seuil_part": {
+      "label": "Seuil de revenu fiscal pour le versement libératoire (1 part)",
+      "default": 27794,
+      "min": 20000,
+      "max": 40000
+    },
+    "tva_franchise_services": {
+      "label": "Franchise de TVA (services)",
+      "default": 36800,
+      "min": 20000,
+      "max": 60000
+    },
+    "tva_franchise_ventes": {
+      "label": "Franchise de TVA (ventes)",
+      "default": 91900,
+      "min": 50000,
+      "max": 150000
+    },
+    "tva_tolerance_services": {
+      "label": "Seuil de tolérance TVA (services)",
+      "default": 39100,
+      "min": 20000,
+      "max": 70000
+    },
+    "annee": {
+      "label": "Année des barèmes en vigueur",
+      "default": 2025,
+      "min": 2024,
+      "max": 2100
+    },
+    "micro_bic_services_plafond": {
+      "label": "Plafond micro-entreprise (services)",
+      "default": 77700,
+      "min": 60000,
+      "max": 120000
+    }
+  }
+}

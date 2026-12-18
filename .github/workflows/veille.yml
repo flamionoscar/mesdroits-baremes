@@ -1,0 +1,38 @@
+# Veille hebdomadaire des barèmes de « Mes Droits Facilités »
+# Lit service-public.fr et OpenFisca, publie baremes.json directement (l'app le télécharge),
+# et ouvre une issue (e-mail) si une valeur n'a pas pu être lue ou paraît suspecte.
+name: Veille des barèmes
+on:
+  schedule:
+    - cron: "17 6 * * 1"   # chaque lundi, 6 h 17 UTC
+  workflow_dispatch: {}
+permissions:
+  contents: write
+  issues: write
+jobs:
+  veille:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+      - name: Lire les sources officielles
+        run: node veille.mjs | tee resultat.txt
+      - name: Publier les nouveaux barèmes
+        run: |
+          git config user.name "veille-baremes"
+          git config user.email "veille-baremes@users.noreply.github.com"
+          git add baremes.json
+          if git diff --cached --quiet; then echo "Rien à publier."; else
+            git commit -m "Barèmes mis à jour le $(date -u +%F)" -m "$(cat resultat.txt)"
+            git push
+          fi
+      - name: Signaler les lectures impossibles
+        if: hashFiles('alertes.md') != ''
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          if [ -s alertes.md ]; then
+            gh issue create --title "Veille des barèmes : vérification à faire ($(date -u +%F))" --body-file alertes.md
+          fi

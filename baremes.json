@@ -1,0 +1,79 @@
+{
+  "schema": 1,
+  "updated": "2026-12-18",
+  "checked": "2026-12-18T12:18:57.726Z",
+  "params": {
+    "pass_annuel": 48060,
+    "taux_cotis_ae": 0.123,
+    "acre_reduction": 0.25,
+    "vfl_taux": 0.017,
+    "vfl_seuil_part": 29315,
+    "tva_tolerance_services": 41250,
+    "micro_bic_services_plafond": 83600,
+    "tva_franchise_services": 37500,
+    "tva_franchise_ventes": 85000,
+    "annee": 2026
+  },
+  "sources": {
+    "pass_annuel": {
+      "url": "https://www.urssaf.fr/accueil/outils-documentation/taux-baremes/plafonds-securite-sociale.html",
+      "verified": null,
+      "note": "OpenFisca, en vigueur au 2026-01-01",
+      "read": "2026-12-18"
+    },
+    "taux_cotis_ae": {
+      "url": "https://entreprendre.service-public.fr/vosdroits/F11677",
+      "verified": "01 juillet 2026",
+      "note": null,
+      "read": "2026-12-18"
+    },
+    "acre_reduction": {
+      "url": "https://entreprendre.service-public.fr/vosdroits/F11677",
+      "verified": "01 juillet 2026",
+      "note": null,
+      "read": "2026-12-18"
+    },
+    "vfl_taux": {
+      "url": "https://entreprendre.service-public.fr/vosdroits/F23267",
+      "verified": "13 mai 2026",
+      "note": null,
+      "read": "2026-12-18"
+    },
+    "vfl_seuil_part": {
+      "url": "https://entreprendre.service-public.fr/vosdroits/F23267",
+      "verified": "13 mai 2026",
+      "note": null,
+      "read": "2026-12-18"
+    },
+    "tva_tolerance_services": {
+      "url": "https://entreprendre.service-public.fr/vosdroits/F21746",
+      "verified": "01 janvier 2026",
+      "note": null,
+      "read": "2026-12-18"
+    },
+    "micro_bic_services_plafond": {
+      "url": "https://entreprendre.service-public.fr/vosdroits/F23267",
+      "verified": "13 mai 2026",
+      "note": null,
+      "read": "2026-12-18"
+    },
+    "tva_franchise_services": {
+      "url": "https://entreprendre.service-public.fr/vosdroits/F21746",
+      "verified": "01 janvier 2026",
+      "note": null,
+      "read": "2026-12-18"
+    },
+    "tva_franchise_ventes": {
+      "url": "https://entreprendre.service-public.fr/vosdroits/F21746",
+      "verified": "01 janvier 2026",
+      "note": null,
+      "read": "2026-12-18"
+    },
+    "annee": {
+      "url": "https://api.fr.openfisca.org",
+      "verified": null,
+      "note": "barèmes en vigueur au 2026-01-01",
+      "read": "2026-12-18"
+    }
+  }
+}
